@@ -1,0 +1,18 @@
+﻿{
+    "vscode": {
+        "path": "code",
+        "aliases": ["visual studio code", "vs code", "code editor"]
+    },
+    "notepad": {
+        "path": "notepad.exe",
+        "aliases": ["text editor"]
+    },
+    "calculator": {
+        "path": "calc.exe",
+        "aliases": ["calc"]
+    },
+    "chrome": {
+        "path": "chrome",
+        "aliases": ["google chrome", "browser"]
+    }
+}

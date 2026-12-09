@@ -1,0 +1,6 @@
+requests
+SpeechRecognition
+PyAudio
+edge-tts
+pygame
+PySide6
