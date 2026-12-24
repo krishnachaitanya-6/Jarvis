@@ -15,4 +15,71 @@
         "path": "chrome",
         "aliases": ["google chrome", "browser"]
     }
+    {
+  "version": "1.0.5",
+  "notes": "Desktop application built from bb5bd1aaea8c7d962c3d65f4816cfb7022cc4836",
+  "pub_date": "2026-11-11T03:11:51.250Z",
+  "platforms": {
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRFBXS1BqVE4xSHFBamRvRG9UWTdlc2pOTUJEd2xXUjg5d1BYOXVJQ1pLQnBpTkRFQVNZYXBGNDJGZ1FUbERWeFphWEdQUmdlYW15UmJqc3VyU0g1bWFoTTAvZTZaSHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzY2MzU4CWZpbGU6T3BlbkphcnZpc18xLjAuNV9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjEuMC41CmJuQzF2S0J4VjJuNWJCaUl0QTduTzNtMXNrNU55d0hRMklQbzlJQ3VCazNFUlJFR3UwbnMxZVp0dDZtWHhaRDZnQi9oNXRlaU9sUkRmZytlcENkRkNRPT0K",
+      "url": "https://api.github.com/repos/open-jarvis/OpenJarvis/releases/assets/733911914"
+    },
+    "linux-x86_64-appimage": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRFBXS1BqVE4xSHFBamRvRG9UWTdlc2pOTUJEd2xXUjg5d1BYOXVJQ1pLQnBpTkRFQVNZYXBGNDJGZ1FUbERWeFphWEdQUmdlYW15UmJqc3VyU0g1bWFoTTAvZTZaSHd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzY2MzU4CWZpbGU6T3BlbkphcnZpc18xLjAuNV9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjEuMC41CmJuQzF2S0J4VjJuNWJCaUl0QTduTzNtMXNrNU55d0hRMklQbzlJQ3VCazNFUlJFR3UwbnMxZVp0dDZtWHhaRDZnQi9oNXRlaU9sUkRmZytlcENkRkNRPT0K",
+      "url": "https://api.github.com/repos/open-jarvis/OpenJarvis/releases/assets/733911914"
+    },
+    "linux-x86_64-deb": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRFBXS1BqVE4xSHRKeVQ4emdpN1YzMXhEbHJiQWJQSXV6VzVOQkEvRitVSTNWaWZIVWhtQzZHY3NMM2RmZUY1VzhkSm9RQnp2ekZiN01zUXZvVEd1QllRNkovOUNMbUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzY2MzU4CWZpbGU6T3BlbkphcnZpc18xLjAuNV9hbWQ2NC5kZWIJdmVyc2lvbjoxLjAuNQpsSmpMK3IyenlRSU54SWtvWGE2bCswYjBTQWh0dTBMbm9Rcm1TK2xCamVRc3REcUQ1eCt4TldKL1ROMkVKdG1zQ0E4a29aU0k0YmZxWFM5MmpvOFNBZz09Cg==",
+      "url": "https://api.github.com/repos/open-jarvis/OpenJarvis/releases/assets/733911673"
+    },
+    "linux-x86_64-rpm": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRFBXS1BqVE4xSG1qRTI0MnYydmhaUEtmbFdPaUtOdTJIVFdyandINFRtcGkyRDh2eWdteUdJMGZXODNyWTl3U2ZPT2RNVGdtY3pIUytjWFFNbHB2ckFLSFdEYjBBYkFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzY2MzU4CWZpbGU6T3BlbkphcnZpcy0xLjAuNS0xLng4Nl82NC5ycG0JdmVyc2lvbjoxLjAuNQpPYWd1Y1J5cG1MdlpkWGw0Tnl0aFMxNVdTZXlHMXp1ckQ5eFhNMmlaczdPVUdONnJOZDFuZitHSXVkQzhtSEk3SVhzOXZjb1N4OFN5UVFvV3JTenlDQT09Cg==",
+      "url": "https://api.github.com/repos/open-jarvis/OpenJarvis/releases/assets/733911769"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRFBXS1BqVE4xSGo3T3IvWnA1WTdJWU1nbHpibnZFb2NzVElhU1NkYzU0MzJTbHZBd3hLaG1BWVlDY1B2Rkt2VldJVDdvUVdoQko3S0dLVmxpeTdOdGt3dm45Rlk5UWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzY2NDIwCWZpbGU6T3BlbkphcnZpcy5hcHAudGFyLmd6CXZlcnNpb246MS4wLjUKdktHbXJXK3UrNTQ5aDdFajRVbG1aVXcrd0p3RnR5S09XVXQ1clgxdy9FdUdZN29vTmZUY2o5NFlXT2ttRDZMbTl2QllaQmtmb3NQV0FaRERkMFhtQ2c9PQo=",
+      "url": "https://api.github.com/repos/open-jarvis/OpenJarvis/releases/assets/733914219"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRFBXS1BqVE4xSGo3T3IvWnA1WTdJWU1nbHpibnZFb2NzVElhU1NkYzU0MzJTbHZBd3hLaG1BWVlDY1B2Rkt2VldJVDdvUVdoQko3S0dLVmxpeTdOdGt3dm45Rlk5UWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzY2NDIwCWZpbGU6T3BlbkphcnZpcy5hcHAudGFyLmd6CXZlcnNpb246MS4wLjUKdktHbXJXK3UrNTQ5aDdFajRVbG1aVXcrd0p3RnR5S09XVXQ1clgxdy9FdUdZN29vTmZUY2o5NFlXT2ttRDZMbTl2QllaQmtmb3NQV0FaRERkMFhtQ2c9PQo=",
+      "url": "https://api.github.com/repos/open-jarvis/OpenJarvis/releases/assets/733914219"
+    },
+    "darwin-universal": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRFBXS1BqVE4xSGo3T3IvWnA1WTdJWU1nbHpibnZFb2NzVElhU1NkYzU0MzJTbHZBd3hLaG1BWVlDY1B2Rkt2VldJVDdvUVdoQko3S0dLVmxpeTdOdGt3dm45Rlk5UWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzY2NDIwCWZpbGU6T3BlbkphcnZpcy5hcHAudGFyLmd6CXZlcnNpb246MS4wLjUKdktHbXJXK3UrNTQ5aDdFajRVbG1aVXcrd0p3RnR5S09XVXQ1clgxdy9FdUdZN29vTmZUY2o5NFlXT2ttRDZMbTl2QllaQmtmb3NQV0FaRERkMFhtQ2c9PQo=",
+      "url": "https://api.github.com/repos/open-jarvis/OpenJarvis/releases/assets/733914219"
+    },
+    "darwin-aarch64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRFBXS1BqVE4xSGo3T3IvWnA1WTdJWU1nbHpibnZFb2NzVElhU1NkYzU0MzJTbHZBd3hLaG1BWVlDY1B2Rkt2VldJVDdvUVdoQko3S0dLVmxpeTdOdGt3dm45Rlk5UWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzY2NDIwCWZpbGU6T3BlbkphcnZpcy5hcHAudGFyLmd6CXZlcnNpb246MS4wLjUKdktHbXJXK3UrNTQ5aDdFajRVbG1aVXcrd0p3RnR5S09XVXQ1clgxdy9FdUdZN29vTmZUY2o5NFlXT2ttRDZMbTl2QllaQmtmb3NQV0FaRERkMFhtQ2c9PQo=",
+      "url": "https://api.github.com/repos/open-jarvis/OpenJarvis/releases/assets/733914219"
+    },
+    "darwin-x86_64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRFBXS1BqVE4xSGo3T3IvWnA1WTdJWU1nbHpibnZFb2NzVElhU1NkYzU0MzJTbHZBd3hLaG1BWVlDY1B2Rkt2VldJVDdvUVdoQko3S0dLVmxpeTdOdGt3dm45Rlk5UWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzY2NDIwCWZpbGU6T3BlbkphcnZpcy5hcHAudGFyLmd6CXZlcnNpb246MS4wLjUKdktHbXJXK3UrNTQ5aDdFajRVbG1aVXcrd0p3RnR5S09XVXQ1clgxdy9FdUdZN29vTmZUY2o5NFlXT2ttRDZMbTl2QllaQmtmb3NQV0FaRERkMFhtQ2c9PQo=",
+      "url": "https://api.github.com/repos/open-jarvis/OpenJarvis/releases/assets/733914219"
+    },
+    "darwin-universal-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRFBXS1BqVE4xSGo3T3IvWnA1WTdJWU1nbHpibnZFb2NzVElhU1NkYzU0MzJTbHZBd3hLaG1BWVlDY1B2Rkt2VldJVDdvUVdoQko3S0dLVmxpeTdOdGt3dm45Rlk5UWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzY2NDIwCWZpbGU6T3BlbkphcnZpcy5hcHAudGFyLmd6CXZlcnNpb246MS4wLjUKdktHbXJXK3UrNTQ5aDdFajRVbG1aVXcrd0p3RnR5S09XVXQ1clgxdy9FdUdZN29vTmZUY2o5NFlXT2ttRDZMbTl2QllaQmtmb3NQV0FaRERkMFhtQ2c9PQo=",
+      "url": "https://api.github.com/repos/open-jarvis/OpenJarvis/releases/assets/733914219"
+    },
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRFBXS1BqVE4xSHFHa1c5NEVJeit6ejBvOVIzL1ZlUTA3cE1IL2dYc2N4NnQwQVh5UFR2THV4VHZWT2wyejUrdlhlK0dBdnR5N3E1R053akw0M2IrOFRRME5tcXl2MFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzY2NDQwCWZpbGU6T3BlbkphcnZpc18xLjAuNV94NjRfZW4tVVMubXNpCXZlcnNpb246MS4wLjUKRUVDQTQyVDhXUHlrWktDN0RtMzNyL3lTbG5oQ01iQVRBRUlvcjhVZE4rMFN1ZTN5dy92QytjTzVCVWl5WTBSQU5Kc0p4TlUzaUZnTFZ0ZkJpb0lnQ0E9PQo=",
+      "url": "https://api.github.com/repos/open-jarvis/OpenJarvis/releases/assets/733914912"
+    },
+    "windows-x86_64-msi": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRFBXS1BqVE4xSHFHa1c5NEVJeit6ejBvOVIzL1ZlUTA3cE1IL2dYc2N4NnQwQVh5UFR2THV4VHZWT2wyejUrdlhlK0dBdnR5N3E1R053akw0M2IrOFRRME5tcXl2MFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzY2NDQwCWZpbGU6T3BlbkphcnZpc18xLjAuNV94NjRfZW4tVVMubXNpCXZlcnNpb246MS4wLjUKRUVDQTQyVDhXUHlrWktDN0RtMzNyL3lTbG5oQ01iQVRBRUlvcjhVZE4rMFN1ZTN5dy92QytjTzVCVWl5WTBSQU5Kc0p4TlUzaUZnTFZ0ZkJpb0lnQ0E9PQo=",
+      "url": "https://api.github.com/repos/open-jarvis/OpenJarvis/releases/assets/733914912"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRFBXS1BqVE4xSHU3dHZydkE4VFdEcDF2aG5tMEdtR2Z5Tmx5K0NMbmFaZ1R2YnFQWXJJajIza1g0Rm1GeHFsT3NNaWpyRzlJbU1oYTh5cHdhc3RlTXVJS3E3Rll4cUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzY2NDQwCWZpbGU6T3BlbkphcnZpc18xLjAuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjUKMW9SRFR5WlRqWFB4VDdCa20zazlqK0Fiem1oYVFzK3BqN2dkaWJiRGkvZHRrbVFHdEhRZDhJSUVwbFEvaHdjL2k1UFZqV1BWSjAvOG01RU9mVW1WQlE9PQo=",
+      "url": "https://api.github.com/repos/open-jarvis/OpenJarvis/releases/assets/733915000"
+    },
+    "windows-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRFBXS1BqVE4xSG5rL2MrWU9HbVNhOVN3VGFXV1U1K2dQdjE4YmRyRFhHOEFkSzgxdHB4amlhNWJlYVJRZ0pta1pEMkM2NHlFZ0JPZHArMCs0YnAvWVp4Y2Y4YlJzZ1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzY2Njk2CWZpbGU6T3BlbkphcnZpc18xLjAuNV9hcm02NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNQpad1RnempWK3RWQklaTGJGajc5dkt5elpnK0tEYllhUXl3K3lENmNxeWY1d1Q5amZua1BNQVBZVlpWUVhqYjdtYTF1dWtmUXBFSnk3N1JNYlAzZDVCZz09Cg==",
+      "url": "https://api.github.com/repos/open-jarvis/OpenJarvis/releases/assets/733925938"
+    },
+    "windows-aarch64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRRFBXS1BqVE4xSG5rL2MrWU9HbVNhOVN3VGFXV1U1K2dQdjE4YmRyRFhHOEFkSzgxdHB4amlhNWJlYVJRZ0pta1pEMkM2NHlFZ0JPZHArMCs0YnAvWVp4Y2Y4YlJzZ1E4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MzY2Njk2CWZpbGU6T3BlbkphcnZpc18xLjAuNV9hcm02NC1zZXR1cC5leGUJdmVyc2lvbjoxLjAuNQpad1RnempWK3RWQklaTGJGajc5dkt5elpnK0tEYllhUXl3K3lENmNxeWY1d1Q5amZua1BNQVBZVlpWUVhqYjdtYTF1dWtmUXBFSnk3N1JNYlAzZDVCZz09Cg==",
+      "url": "https://api.github.com/repos/open-jarvis/OpenJarvis/releases/assets/733925938"
+    }
+  }
+}
 }
